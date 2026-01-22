@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Project Specific
+# We keep dataset.csv and .pkl models so your friend can run it immediately!
+# If dataset.csv gets too large (>100MB), add it here.
